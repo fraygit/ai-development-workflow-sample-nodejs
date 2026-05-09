@@ -1,0 +1,13 @@
+{
+  "name": "ai-development-workflow-sample-nodejs",
+  "version": "1.0.0",
+  "description": "Sample Node.js app — POC target for AIDevFlow automated code changes",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/**/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
