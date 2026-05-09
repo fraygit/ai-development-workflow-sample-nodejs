@@ -1,9 +1,9 @@
-function greet() {
-  return 'Hello World'
+function greet(name) {
+  return `Hello, ${name}!`
 }
 
 function main() {
-  console.log(greet())
+  console.log(greet('World'))
 }
 
 main()
